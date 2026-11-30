@@ -1,6 +1,8 @@
 # Cyclic shifts of group sequencings
 
-**IulianRobert94**, with **OpenAI Codex** assisting with the proof and Lean formalization.
+**Iulian Robert Andrei**, with **OpenAI Codex** assisting with the proof and Lean formalization.
+
+Independent researcher, Bucharest, Romania · [andreiiulianrobert@gmail.com](mailto:andreiiulianrobert@gmail.com) · [GitHub profile](https://github.com/IulianRobert94)
 
 Zack Baker asked whether a nontrivial rotation of the nonzero entries of a constructive ordering of the residues modulo n can still be constructive. An ordering is constructive when its partial sums, starting with zero, are all distinct. The answer is **no**, for every shift. The proof works for every finite abelian group. [Baker’s question 021:10, page 7](https://westcoastnumbertheory.org/wp-content/uploads/2022/12/wcnt-problems-2021.pdf#page=7) · [The Lean proof](Baker.lean)
 
@@ -16,3 +18,5 @@ Lean 4.33.1 checks the statement for cyclic groups as Baker.wcnt_021_10 and the 
 
     lake exe cache get
     lake build
+
+[Software Heritage snapshot of the proof sources](https://archive.softwareheritage.org/swh:1:snp:cdd1294119126fc93b756cf84a7ed9ed98e5a844/) · [Publication and priority record](PRIORITY.md) · [Lean build history](https://github.com/IulianRobert94/baker-group-sequencings/actions/workflows/lean.yml)
