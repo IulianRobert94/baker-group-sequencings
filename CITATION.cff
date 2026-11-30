@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite IulianRobert94. OpenAI Codex assisted with the proof and Lean formalization."
+title: "Cyclic shifts of group sequencings: an answer to Zack Baker's WCNT 021:10"
+authors:
+  - family-names: "IulianRobert94"
+    website: "https://github.com/IulianRobert94"
+repository-code: "https://github.com/IulianRobert94/baker-group-sequencings"
